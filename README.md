@@ -1,5 +1,5 @@
 <!-- HEADER:START -->
-<h2 align="center">⚓ Captain Donat · Day 1,887 at sea</h2>
+<h2 align="center">⚓ Captain Donat · Day 1,889 at sea</h2>
 <br />
 <!-- HEADER:END -->
 
@@ -19,11 +19,11 @@
 <br /><br /><br />
 
 <h3 align="center">🗺️ Last seen plundering <a href="https://github.com/DonatNathan/foundry-coding-style">foundry-coding-style</a></h3>
-<p align="center"><sub>7 hours ago</sub></p>
+<p align="center"><sub>14 hours ago</sub></p>
 
 <p align="center"><a href="https://github.com/DonatNathan/foundry-coding-style"><img src="./assets/parrot.svg" width="640" alt="The parrot repeats the last commit in pirate speak" /></a></p>
 
-<p align="center"><sub>🦜 The parrot overheard <code>add: base for project coding style, still house rules to update a bit</code> and won't stop repeating it.</sub></p>
+<p align="center"><sub>🦜 The parrot overheard <code>Merge pull request #1 from DonatNathan/ci/formatCheck</code> and won't stop repeating it.</sub></p>
 
 <br /><br /><br />
 <!-- CAPTAINS-LOG:END -->
@@ -31,7 +31,7 @@
 ## 🏴‍☠️ Ship's Ledger
 
 <!-- LEDGER:START -->
-<p align="center"><img src="./assets/stats.svg" width="680" alt="908 commits plundered, 17 ships commanded, 11 stars stolen, 24 crew members" /></p>
+<p align="center"><img src="./assets/stats.svg" width="680" alt="926 commits plundered, 17 ships commanded, 11 stars stolen, 24 crew members" /></p>
 <!-- LEDGER:END -->
 
 ## 🦜 Latest Recruits
