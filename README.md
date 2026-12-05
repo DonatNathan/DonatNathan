@@ -1,5 +1,5 @@
 <!-- HEADER:START -->
-<h2 align="center">⚓ Captain Donat · Day 1,891 at sea</h2>
+<h2 align="center">⚓ Captain Donat · Day 1,892 at sea</h2>
 <br />
 <!-- HEADER:END -->
 
@@ -19,7 +19,7 @@
 <br /><br /><br />
 
 <h3 align="center">🗺️ Last seen plundering <a href="https://github.com/DonatNathan/foundry-atlas">foundry-atlas</a></h3>
-<p align="center"><sub>8 hours ago</sub></p>
+<p align="center"><sub>1 day ago</sub></p>
 
 <p align="center"><a href="https://github.com/DonatNathan/foundry-atlas"><img src="./assets/parrot.svg" width="640" alt="The parrot repeats the last commit in pirate speak" /></a></p>
 
