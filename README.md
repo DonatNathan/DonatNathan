@@ -1,5 +1,5 @@
 <!-- HEADER:START -->
-<h2 align="center">⚓ Captain Donat · Day 1,905 at sea</h2>
+<h2 align="center">⚓ Captain Donat · Day 1,906 at sea</h2>
 <br />
 <!-- HEADER:END -->
 
